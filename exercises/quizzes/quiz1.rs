@@ -12,6 +12,11 @@
 // the quantity bought.
 // fn calculate_price_of_apples(???) -> ??? { ??? }
 
+fn calculate_price_of_apples(cnt: u16) -> u16 {
+    let price: u16 = if cnt > 40 {1} else {2};
+    price * cnt
+}
+
 fn main() {
     // You can optionally experiment here.
 }
